@@ -2,7 +2,7 @@
 
 **Desarrollador de Software Junior** · Python · SQL · IA — Córdoba, Argentina 🇦🇷
 
-Estudio la **Tecnicatura Superior en Desarrollo de Software** en el ISPC (2.º año) y hace un año desarrollo sistemas que ayudan a comercios a automatizar su día a día: turnos, agendas y recordatorios. Busco mi primer puesto como desarrollador junior en backend, frontend o IA.
+Estudio la **Tecnicatura Superior en Desarrollo de Software** en el ISPC (desde 2026) y hace un año desarrollo sistemas que ayudan a comercios a automatizar su día a día: turnos, agendas y recordatorios. Busco mi primer puesto como desarrollador junior en backend, frontend o IA.
 
 ---
 
