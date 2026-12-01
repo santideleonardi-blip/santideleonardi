@@ -1,8 +1,8 @@
 # Hola, soy Santiago De Leonardi 👋
 
-**Desarrollador de Software Junior** · Python · SQL · IA — Córdoba, Argentina 🇦🇷
+**Desarrollador Full Stack Junior** · React · TypeScript · PostgreSQL — Córdoba, Argentina 🇦🇷
 
-Estudio la **Tecnicatura Superior en Desarrollo de Software** en el ISPC (desde 2026) y hace un año desarrollo sistemas que ayudan a comercios a automatizar su día a día: turnos, agendas y recordatorios. Busco mi primer puesto como desarrollador junior en backend, frontend o IA.
+Estudio la **Tecnicatura Superior en Desarrollo de Software** en el ISPC y desarrollo aplicaciones web completas, de punta a punta: frontend, backend, base de datos y deploy. Busco mi primer puesto como desarrollador full stack junior.
 
 ---
 
@@ -19,7 +19,7 @@ Estudio la **Tecnicatura Superior en Desarrollo de Software** en el ISPC (desde 
 
 ### 🛠️ Tecnologías
 
-- **Lenguajes:** Python, SQL, JavaScript
+- **Lenguajes:** JavaScript, TypeScript, Python, SQL, HTML, CSS
 - **Frontend:** React, Vite, Tailwind CSS
 - **Bases de datos y despliegue:** Supabase (PostgreSQL), Vercel, GitHub Actions
 - **Herramientas:** Git, GitHub, Figma, VS Code
